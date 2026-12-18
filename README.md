@@ -5,7 +5,10 @@
 This library reads the encoder input and outputs condition while being read as either `CLOCKWISE` or `ANTICLOCKWISE` (Counter-Clockwise). which can be used in code without the hassle of writing complicated logic of interpriting Encoder inputs.
 
 ## Installation
-Search `KY040RotaryEncoder` in _Arduino IDE_ or _PlatformIO_ and add to your project.
+<!-- Search `KY040RotaryEncoder` in _Arduino IDE_ or _PlatformIO_ and add to your project. -->
+- 
+- _Arduino IDE_ : Press `Code` (around the repo top) → Download ZIP → `Sketch` → `Include Library` → `Add .ZIP Library`. 
+- _PlatformIO_ : Add the GitHub repository ZIP URL (https://github.com/Mahir29Flame/KY040RotaryEncoder/archive/refs/heads/main.zip) to `lib_deps` section inside `platformio.ini`.
 
 ## Usage Example:
 These examples can be found in AIDE examples list in the name of `KY040RotaryEncoder`.
