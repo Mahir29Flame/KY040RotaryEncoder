@@ -1,0 +1,19 @@
+{
+  "name": "KY040RotaryEncoder",
+  "version": "0.1.0",
+  "description": "A simple KY-040 rotary encoder library.",
+  "keywords": ["arduino", "esp", "rotary-encoder", "KY040"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mahir29Flame/KY040RotaryEncoder.git"
+  },
+  "authors": [
+    {
+      "name": "Mahir29Flame",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*"
+}
