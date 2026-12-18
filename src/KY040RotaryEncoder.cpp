@@ -22,9 +22,9 @@ EncoderDirection KY040RotaryEncoder::read(){
     if (lastCLK_ == HIGH && currentCLK == LOW){
         lastCLK_ = currentCLK;
         if (currentCLK == DTOut){
-            return ANTICLOCKWISE;  // Meaning: AntiCLockWise // not sure how to do this. used to do this in Py.
+            return ANTICLOCKWISE;  // Meaning: AntiCLockWise/CounterClockWise
         } else {     
-            return CLOCKWISE;  // Meaning: AntiCLockWise // not sure how to do this. used to do this in Py.
+            return CLOCKWISE;  // Meaning: CLockWise 
         }
     }
     lastCLK_ = currentCLK;
