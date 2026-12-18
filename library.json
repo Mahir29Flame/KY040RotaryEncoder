@@ -1,6 +1,6 @@
 {
   "name": "KY040RotaryEncoder",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "description": "A simple KY-040 rotary encoder library.",
   "keywords": ["arduino", "esp", "rotary-encoder", "KY040"],
   "repository": {
@@ -19,9 +19,9 @@
   "export": {
     "exclude": [
         "examples/AIDE/**",
-        "*.ini",
-        "*.toml",
-        "*platformio*"
+        "**wokwi.toml",
+        "**diagram.json",
+        "**platformio.ini"
     ]
   }
 }
