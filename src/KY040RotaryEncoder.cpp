@@ -27,6 +27,6 @@ EncoderDirection KY040RotaryEncoder::read(){
             return CLOCKWISE;  // Meaning: AntiCLockWise // not sure how to do this. used to do this in Py.
         }
     }
-
+    lastCLK_ = currentCLK;
     return NONE;
 }
