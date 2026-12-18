@@ -8,7 +8,7 @@ This library reads the encoder input and outputs condition if the _Encoder_ as e
 <!-- Search `KY040RotaryEncoder` in _Arduino IDE_ or _PlatformIO_ and add to your project. -->
 - _Arduino IDE_ : Press `Code` (around the repo top) → Download ZIP → `Sketch` → `Include Library` → `Add .ZIP Library`. 
 - _PlatformIO_ : Open `PIO Home` → `Libraries` → Search `KY040RotaryEncoder` → [_Install_](https://registry.platformio.org/libraries/mahir29flame/KY040RotaryEncoder). \
-Or, add `mahir29flame/KY040RotaryEncoder@^0.1.0` to your `platformio.ini` file.
+Or, add `mahir29flame/KY040RotaryEncoder@^0.1.1` to your `platformio.ini` file.
 
 ## Usage Example:
 These examples can be found in AIDE examples list in the name of `KY040RotaryEncoder`.
