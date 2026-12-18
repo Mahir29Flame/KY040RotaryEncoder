@@ -20,14 +20,13 @@ EncoderDirection KY040RotaryEncoder::read(){
     bool DTOut = bool(digitalRead(DTPin_));
     
     if (lastCLK_ == HIGH && currentCLK == LOW){
+        lastCLK_ = currentCLK;
         if (currentCLK == DTOut){
             return ANTICLOCKWISE;  // Meaning: AntiCLockWise // not sure how to do this. used to do this in Py.
-            
         } else {     
             return CLOCKWISE;  // Meaning: AntiCLockWise // not sure how to do this. used to do this in Py.
         }
     }
 
-    lastCLK_ = currentCLK;
     return NONE;
 }
