@@ -10,10 +10,35 @@ Search `KY040RotaryEncoder` in _Arduino IDE_ or _PlatformIO_ and add to your pro
 ## Usage Example:
 These examples can be found in AIDE examples list in the name of `KY040RotaryEncoder`.
 You can see them here too: 
-- [Arduino IDE](examples/BasicUsage/AIDE/BasicUsage.ino): \
-```cpp:examples/BasicUsage/AIDE/BasicUsage.ino```
-- [PlatformIO](examples/BasicUsage/PIO/BasicUsage.cpp): \
-```cpp:examples/BasicUsage/PIO/BasicUsage.cpp```
+- [Arduino IDE](examples/BasicUsage/AIDE/BasicUsage.ino): 
+```arduino
+#include <KY040RotaryEncoder.h>
+
+const byte CLKPin = 19;
+const byte DTPin = 18;
+int count = 0;  // for the example
+
+KY040RotaryEncoder encoder(CLKPin, DTPin); // you can name it anything, not strictly `encoder`
+
+void setup(){
+    Serial.begin(115200); // For ESP32
+    encoder.begin();  // Critical command!
+}
+
+void loop(){
+    EncoderDirection direction = encoder.read(); // EncoderDirection is the var. type
+    if (direction == CLOCKWISE){
+        ++count;
+    }
+    if (direction == ANTICLOCKWISE){
+        --count;
+    }
+    Serial.println(count);
+    delay(5);
+}
+```
+- [PlatformIO](examples/BasicUsage/PIO/BasicUsage.cpp) (Identical).
+
 
 
 

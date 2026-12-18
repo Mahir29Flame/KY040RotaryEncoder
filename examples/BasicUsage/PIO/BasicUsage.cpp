@@ -2,13 +2,13 @@
 
 const byte CLKPin = 19;
 const byte DTPin = 18;
-int count = 0;
+int count = 0;  // for the example
 
 KY040RotaryEncoder encoder(CLKPin, DTPin); // you can name it anything, not strictly `encoder`
 
 void setup(){
     Serial.begin(115200); // For ESP32
-    encoder.begin();
+    encoder.begin();  // Critical command!
 }
 
 void loop(){
