@@ -42,8 +42,10 @@ void loop(){
 ```
 - [PlatformIO](examples/BasicUsage/PIO/BasicUsage.cpp) (Identical).
 
+## **Limitations**
 
-
-
+*This version does not include software debouncing.
+Mechanical encoder noise **may** occasionally cause
+extra readings.*
 
 ###### [Purely Handwritten btw.]
