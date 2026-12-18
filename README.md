@@ -1,6 +1,6 @@
 # KY040RotaryEncoder
 ### An Arduino Library for Rotary Encoder (prefferably KY-040).
-
+[![PlatformIO Registry](https://badges.registry.platformio.org/packages/mahir29flame/library/KY040RotaryEncoder.svg)](https://registry.platformio.org/libraries/mahir29flame/KY040RotaryEncoder)
 ## Description
 This library reads the encoder input and outputs condition if the _Encoder_ as either `CLOCKWISE` or `ANTICLOCKWISE` (Counter-Clockwise). `NONE` is returned if no change has been detected. which can be used in code without the hassle of writing complicated logic of interpriting Encoder inputs.
 
