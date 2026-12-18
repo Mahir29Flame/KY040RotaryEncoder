@@ -13,7 +13,7 @@ This library reads the encoder input and outputs condition if the _potentiometer
 ## Usage Example:
 These examples can be found in AIDE examples list in the name of `KY040RotaryEncoder`.
 You can see them here too: 
-- [Arduino IDE](examples/BasicUsage/AIDE/BasicUsage.ino): 
+- [Arduino IDE](examples/AIDE/BasicUsage/BasicUsage.ino): 
 ```arduino
 #include <KY040RotaryEncoder.h>
 
@@ -40,7 +40,7 @@ void loop(){
     delay(5);
 }
 ```
-- [PlatformIO](examples/BasicUsage/PIO/BasicUsage.cpp) (Identical).
+- [PlatformIO](examples/PIO/BasicUsage/src/BasicUsage.cpp) (Identical).
 
 ## **Limitations**
 

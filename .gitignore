@@ -2,3 +2,4 @@
 *wokwi.toml
 .pio
 *.vscode
+*.gz
